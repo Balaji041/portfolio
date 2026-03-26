@@ -4,7 +4,8 @@ services:
     name: balaji-portfolio
     runtime: node
     plan: free
-    buildCommand: npm install --prefix server && npm install --prefix client && npm run build --prefix client
+    # Root npm install runs postinstall (installs server + client); build is safe if Render only runs npm run build
+    buildCommand: npm install && npm run build
     startCommand: npm start --prefix server
     envVars:
       - key: NODE_VERSION
