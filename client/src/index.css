@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-slate-200 min-h-screen;
+  background-image: theme(backgroundImage.grid);
+  background-size: theme(backgroundSize.grid);
+}
