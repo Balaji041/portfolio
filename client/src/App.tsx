@@ -83,38 +83,47 @@ export default function App() {
   return (
     <div className="relative mx-auto min-h-screen max-w-5xl px-4 pb-24 pt-8 sm:px-6 lg:px-8">
       <header className="mb-16 flex flex-col gap-6 border-b border-slate-800/80 pb-10 sm:flex-row sm:items-start sm:justify-between">
-        <div>
-          <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-cyan-400/90">
-            Portfolio
-          </p>
-          <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
-            {profile.name}
-          </h1>
-          <p className="mt-2 text-xl text-cyan-200/90">{profile.title}</p>
-          <div className="mt-4 flex flex-wrap gap-2">
-            <Pill>{profile.location}</Pill>
-            <Pill>{profile.email}</Pill>
-            <Pill>{profile.phone}</Pill>
-            <Pill>
-              <a
-                href={profile.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-inherit underline-offset-2 hover:underline"
-              >
-                LinkedIn
-              </a>
-            </Pill>
-            <Pill>
-              <a
-                href={profile.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-inherit underline-offset-2 hover:underline"
-              >
-                GitHub
-              </a>
-            </Pill>
+        <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:gap-8">
+          <img
+            src="/profile.png"
+            alt={profile.name}
+            width={160}
+            height={160}
+            className="h-32 w-32 shrink-0 rounded-full border-2 border-cyan-500/35 object-cover shadow-lg shadow-black/30 ring-2 ring-cyan-500/15 sm:h-40 sm:w-40"
+          />
+          <div className="min-w-0">
+            <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-cyan-400/90">
+              Portfolio
+            </p>
+            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
+              {profile.name}
+            </h1>
+            <p className="mt-2 text-xl text-cyan-200/90">{profile.title}</p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Pill>{profile.location}</Pill>
+              <Pill>{profile.email}</Pill>
+              <Pill>{profile.phone}</Pill>
+              <Pill>
+                <a
+                  href={profile.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-inherit underline-offset-2 hover:underline"
+                >
+                  LinkedIn
+                </a>
+              </Pill>
+              <Pill>
+                <a
+                  href={profile.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-inherit underline-offset-2 hover:underline"
+                >
+                  GitHub
+                </a>
+              </Pill>
+            </div>
           </div>
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2 sm:justify-end">
